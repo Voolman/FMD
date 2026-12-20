@@ -1,0 +1,271 @@
+{
+  "source": "catalog",
+  "schema_version": 1,
+  "currency": "RUB",
+  "categories": [
+    {
+      "code": "ELEC",
+      "title": "Электроника",
+      "items": [
+        {
+          "sku": "SKU-0001",
+          "title": "Смартфон Nexus 5",
+          "price_rub": "24990.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0002",
+          "title": "Ноутбук Vector 14",
+          "price_rub": "69990.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0003",
+          "title": "Наушники AirBeat",
+          "price_rub": "5490.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0004",
+          "title": "Клавиатура Mechanic K1",
+          "price_rub": "4590.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0005",
+          "title": "Монитор ClearView 27",
+          "price_rub": "18990.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0006",
+          "title": "Внешний диск 1 ТБ",
+          "price_rub": "6390.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0007",
+          "title": "Умная колонка HomeMini",
+          "price_rub": "7990.00",
+          "active": true
+        }
+      ]
+    },
+    {
+      "code": "BOOK",
+      "title": "Книги",
+      "items": [
+        {
+          "sku": "SKU-0008",
+          "title": "Python: практикум",
+          "price_rub": "1290.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0009",
+          "title": "Базы данных для инженеров",
+          "price_rub": "1890.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0010",
+          "title": "Алгоритмы на примерах",
+          "price_rub": "1590.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0011",
+          "title": "SQL без магии",
+          "price_rub": "1450.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0012",
+          "title": "Архитектура данных",
+          "price_rub": "2190.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0013",
+          "title": "Математика для аналитика",
+          "price_rub": "1790.00",
+          "active": true
+        }
+      ]
+    },
+    {
+      "code": "HOME",
+      "title": "Дом и кухня",
+      "items": [
+        {
+          "sku": "SKU-0014",
+          "title": "Кофемашина Compact",
+          "price_rub": "15990.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0015",
+          "title": "Набор кастрюль",
+          "price_rub": "8490.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0016",
+          "title": "Лампа Reading",
+          "price_rub": "2290.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0017",
+          "title": "Плед Soft",
+          "price_rub": "1990.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0018",
+          "title": "Органайзер Wood",
+          "price_rub": "1490.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0019",
+          "title": "Блендер Turbo",
+          "price_rub": "5490.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0020",
+          "title": "Пылесос MiniJet",
+          "price_rub": "11990.00",
+          "active": true
+        }
+      ]
+    },
+    {
+      "code": "SPORT",
+      "title": "Спорт",
+      "items": [
+        {
+          "sku": "SKU-0021",
+          "title": "Коврик для йоги",
+          "price_rub": "1890.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0022",
+          "title": "Гантели 5 кг",
+          "price_rub": "2990.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0023",
+          "title": "Скакалка Pro",
+          "price_rub": "790.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0024",
+          "title": "Велосипед City 7",
+          "price_rub": "24990.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0025",
+          "title": "Термобутылка",
+          "price_rub": "1290.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0026",
+          "title": "Рюкзак Active",
+          "price_rub": "3490.00",
+          "active": true
+        }
+      ]
+    },
+    {
+      "code": "BEAUTY",
+      "title": "Красота",
+      "items": [
+        {
+          "sku": "SKU-0027",
+          "title": "Крем для рук",
+          "price_rub": "590.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0028",
+          "title": "Шампунь Herbal",
+          "price_rub": "790.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0029",
+          "title": "Набор кистей",
+          "price_rub": "2190.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0030",
+          "title": "Тоник Fresh",
+          "price_rub": "690.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0031",
+          "title": "Маска для лица",
+          "price_rub": "450.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0032",
+          "title": "Парфюм Light",
+          "price_rub": "3990.00",
+          "active": true
+        }
+      ]
+    },
+    {
+      "code": "KIDS",
+      "title": "Детские товары",
+      "items": [
+        {
+          "sku": "SKU-0033",
+          "title": "Конструктор Town",
+          "price_rub": "3490.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0034",
+          "title": "Настольная игра Quiz",
+          "price_rub": "2590.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0035",
+          "title": "Рюкзак школьный",
+          "price_rub": "2990.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0036",
+          "title": "Набор фломастеров",
+          "price_rub": "690.00",
+          "active": true
+        },
+        {
+          "sku": "SKU-0037",
+          "title": "Пазл 1000 деталей",
+          "price_rub": "1190.00",
+          "active": false
+        },
+        {
+          "sku": "SKU-0038",
+          "title": "Мягкая игрушка Лис",
+          "price_rub": "1490.00",
+          "active": false
+        }
+      ]
+    }
+  ]
+}

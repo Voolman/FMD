@@ -1,0 +1,4 @@
+customer_code,full_name,email,region_code,registered_at
+C001,Анна Иванова,client01@example.ru,MSK,2024-01-10 09:00:00
+C002,Иван Смирнов,client02@example.ru,SPB,2024-02-11 10:30:00
+C003,Мария Кузнецова,client03@example.ru,KZN,2024-03-12 11:45:00

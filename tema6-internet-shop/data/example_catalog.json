@@ -1,0 +1,18 @@
+{
+  "source": "catalog-example",
+  "schema_version": 1,
+  "categories": [
+    {
+      "code": "BOOK",
+      "title": "Книги",
+      "items": [
+        {
+          "sku": "SKU-EX-0001",
+          "title": "Учебный пример",
+          "price_rub": "990.00",
+          "active": true
+        }
+      ]
+    }
+  ]
+}
